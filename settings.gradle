@@ -1,0 +1,29 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+    plugins {
+        id "com.android.application" version "8.11.1"
+        id "com.android.library" version "8.11.1"
+        id "org.jetbrains.kotlin.android" version "2.2.20"
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "Tsuyu-Check"
+
+include ":app"
+
+// The library of the service, a submodule
+["aidl", "shared", "api", "provider"].each {
+    include ":$it"
+    project(":$it").projectDir = file("api/$it")
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="BaseTheme" parent="android:Theme.Material.NoActionBar" />
+
+    <bool name="light">false</bool>
+
+    <color name="page">#0F1217</color>
+    <color name="card">#191E25</color>
+    <color name="card_stroke">#303842</color>
+    <color name="dialog">#222A34</color>
+    <color name="text">#F2F5F9</color>
+    <color name="text_secondary">#B2BFCE</color>
+    <color name="accent">#DFD0A3</color>
+    <color name="passed">#81C995</color>
+    <color name="failed">#F2B8B5</color>
+    <color name="urgent">#FF5A4F</color>
+</resources>

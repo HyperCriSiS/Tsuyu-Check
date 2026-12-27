@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?android:colorControlHighlight">
+    <item>
+        <selector>
+            <item android:state_enabled="false">
+                <shape>
+                    <corners android:radius="10dp" />
+                    <solid android:color="@color/gold_disabled" />
+                </shape>
+            </item>
+            <!-- For a keyboard or the remote of a TV -->
+            <item android:state_focused="true">
+                <shape>
+                    <corners android:radius="10dp" />
+                    <gradient
+                        android:angle="315"
+                        android:endColor="@color/gold"
+                        android:startColor="@color/gold_highlight" />
+                    <stroke
+                        android:width="3dp"
+                        android:color="?android:textColorPrimary" />
+                </shape>
+            </item>
+            <item>
+                <shape>
+                    <corners android:radius="10dp" />
+                    <gradient
+                        android:angle="315"
+                        android:endColor="@color/gold"
+                        android:startColor="@color/gold_highlight" />
+                    <stroke
+                        android:width="1dp"
+                        android:color="@color/gold" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+</ripple>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false">
+
+    <LinearLayout style="@style/Page">
+
+        <TextView
+            style="@style/Text.Heading"
+            android:text="@string/quick_title" />
+
+        <TextView
+            style="@style/Text"
+            android:text="@string/quick_explanation" />
+
+        <Button
+            android:id="@+id/button"
+            style="@style/Button" />
+
+        <TextView
+            android:id="@+id/result"
+            style="@style/Text.Result"
+            android:accessibilityLiveRegion="polite" />
+
+        <LinearLayout
+            android:id="@+id/groups"
+            style="@style/Card"
+            android:padding="0dp"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

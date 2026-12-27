@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gold">#B49A64</color>
+    <color name="gold_highlight">#DFD0A3</color>
+    <color name="gold_ink">#17130B</color>
+    <color name="gold_disabled">#40B49A64</color>
+    <color name="icon_background">#191E25</color>
+
+    <dimen name="side">16dp</dimen>
+</resources>

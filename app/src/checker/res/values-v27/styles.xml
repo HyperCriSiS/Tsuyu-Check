@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Before, the buttons of a light bar would be white on white. -->
+    <style name="AppTheme.Bars" parent="AppTheme">
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">@bool/light</item>
+    </style>
+</resources>

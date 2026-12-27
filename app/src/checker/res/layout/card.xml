@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Card">
+
+    <TextView
+        android:id="@+id/title"
+        style="@style/Text.Title" />
+
+    <TextView
+        android:id="@+id/text"
+        style="@style/Text" />
+
+    <TextView
+        android:id="@+id/result"
+        style="@style/Text.Result"
+        android:accessibilityLiveRegion="polite"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/button"
+        style="@style/Button"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/more"
+        style="@style/Button.Secondary"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/details"
+        style="@style/Text.Details"
+        android:visibility="gone" />
+</LinearLayout>

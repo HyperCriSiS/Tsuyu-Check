@@ -1,0 +1,97 @@
+// Two apps: "checker" is Tsuyu Check, "target" is the small app that it installs, hides, clears and removes.
+import com.android.build.api.artifact.SingleArtifact
+
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+}
+
+android {
+    namespace = "moe.shizuku.apicheck"
+    defaultConfig {
+        applicationId = "io.github.hypercrisis.tsuyucheck"
+        versionCode = 1
+        versionName = "1.0"
+    }
+    buildFeatures {
+        buildConfig = true
+    }
+    signingConfigs {
+        release {
+            // The key is outside of the repository. Without it the release build stays unsigned.
+            def file = rootProject.file("signing.properties")
+            if (file.canRead()) {
+                def props = new Properties()
+                file.withInputStream { props.load(it) }
+                storeFile rootProject.file(props["KEYSTORE_FILE"])
+                storePassword props["KEYSTORE_PASSWORD"]
+                keyAlias props["KEYSTORE_ALIAS"]
+                keyPassword props["KEYSTORE_ALIAS_PASSWORD"]
+            }
+        }
+    }
+    buildTypes {
+        release {
+            if (signingConfigs.release.storeFile != null) signingConfig = signingConfigs.release
+        }
+    }
+    flavorDimensions += "role"
+    productFlavors {
+        checker {
+            dimension = "role"
+        }
+        target {
+            dimension = "role"
+            applicationIdSuffix = ".target"
+        }
+    }
+    kotlinOptions {
+        jvmTarget = "21"
+    }
+}
+
+// The target is Java and stays small without the Kotlin library.
+configurations.configureEach {
+    if (name.startsWith("target")) exclude group: "org.jetbrains.kotlin"
+}
+
+dependencies {
+    checkerImplementation project(":api")
+    checkerImplementation project(":provider")
+    testImplementation "junit:junit:4.13.2"
+}
+
+abstract class CopyTarget extends DefaultTask {
+
+    @InputDirectory
+    abstract DirectoryProperty getApk()
+
+    @OutputDirectory
+    abstract DirectoryProperty getAssets()
+
+    @Inject
+    abstract FileSystemOperations getFiles()
+
+    @TaskAction
+    void copy() {
+        files.sync {
+            from(apk) {
+                include "*.apk"
+                rename { "target.apk" }
+            }
+            into assets
+        }
+    }
+}
+
+// The debug build of the target, whatever the checker is built as: Android installs no APK without a signature.
+def copyTarget = tasks.register("copyTargetApk", CopyTarget)
+
+androidComponents {
+    onVariants(selector().withName("targetDebug")) { target ->
+        copyTarget.configure { apk = target.artifacts.get(SingleArtifact.APK.INSTANCE) }
+    }
+    onVariants(selector().withFlavor("role", "checker")) { checker ->
+        checker.sources.assets.addGeneratedSourceDirectory(copyTarget) { it.assets }
+    }
+}

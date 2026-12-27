@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false">
+
+    <LinearLayout style="@style/Page">
+
+        <TextView
+            style="@style/Text.Heading"
+            android:text="@string/app_name" />
+
+        <include
+            android:id="@+id/all"
+            layout="@layout/all" />
+
+        <include
+            android:id="@+id/report"
+            layout="@layout/card" />
+
+        <Button
+            android:id="@+id/singles_button"
+            style="@style/Button.Secondary"
+            android:layout_marginTop="16dp" />
+
+        <LinearLayout
+            android:id="@+id/singles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <include
+                android:id="@+id/quick"
+                layout="@layout/card" />
+
+            <include
+                android:id="@+id/restart"
+                layout="@layout/card" />
+
+            <include
+                android:id="@+id/night"
+                layout="@layout/card" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

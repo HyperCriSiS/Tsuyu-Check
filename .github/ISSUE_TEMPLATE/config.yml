@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Problems with Tsuyu
+    url: https://github.com/HyperCriSiS/Tsuyu/issues
+    about: Please report problems with Tsuyu itself there.

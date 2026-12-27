@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="BaseTheme" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <bool name="light">true</bool>
+
+    <!-- The colors of Tsuyu -->
+    <color name="page">#FAF8F4</color>
+    <color name="card">#FFFFFF</color>
+    <color name="card_stroke">#E7E2D9</color>
+    <color name="dialog">#FFFFFF</color>
+    <color name="text">#1D2026</color>
+    <color name="text_secondary">#55585F</color>
+    <color name="accent">#6B5628</color>
+    <color name="passed">#2E7D32</color>
+    <color name="failed">#B3261E</color>
+    <color name="urgent">#C62828</color>
+</resources>

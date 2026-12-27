@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false">
+
+    <LinearLayout style="@style/Page">
+
+        <TextView
+            style="@style/Text.Heading"
+            android:text="@string/report_title" />
+
+        <TextView
+            style="@style/Text"
+            android:text="@string/report_note" />
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                android:id="@+id/details"
+                style="@style/Text.Details"
+                android:layout_marginTop="0dp"
+                android:text="@string/service_searching" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/buttons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <Button
+                android:id="@+id/github"
+                style="@style/Button"
+                android:text="@string/report_github" />
+
+            <TextView
+                style="@style/Text"
+                android:text="@string/report_github_text" />
+
+            <Button
+                android:id="@+id/copy"
+                style="@style/Button.Secondary"
+                android:text="@string/report_copy" />
+
+            <Button
+                android:id="@+id/share"
+                style="@style/Button.Secondary"
+                android:text="@string/report_share" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
