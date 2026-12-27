@@ -3,6 +3,7 @@
 - Language for code, comments, commits and docs: American English. UI texts: English in `values`, German in `values-de`.
 - `api` is a submodule that points at HyperCriSiS/Shizuku-API.
 - The app has no internet permission, and the report leaves out everything private (`Logs.clean`, `Report`). A new line in the report needs a test for what it leaves out.
+- Reports of the app go to the issues of HyperCriSiS/Tsuyu, whose form `device_report.yml` the link in `Report` fills in. The issues here are for the app itself only.
 - The app ID `io.github.hypercrisis.tsuyucheck` and the signing key never change. The key is not in the repository.
 
 ## README style

@@ -33,7 +33,7 @@ Or download the APK from the [latest release](https://github.com/HyperCriSiS/Tsu
 2. Open Tsuyu Check and allow its request for access.
 3. Tap **Start full test**. The single tests are under **Show single tests**.
 4. Leave airplane mode off during the night, because it can end the service.
-5. Open the report and tap **Create a GitHub report**. The form opens in your browser with the report filled in, and only you can submit it.
+5. Open the report and tap **Create a GitHub report**. The form of Tsuyu opens in your browser with the report filled in, and only you can submit it.
 
 ## 🖼️ Screenshots
 
@@ -57,7 +57,8 @@ Names of other apps, networks, devices and files, keys, accounts and addresses a
 
 ## 💬 Support
 
-Send reports in the [issue tracker](https://github.com/HyperCriSiS/Tsuyu-Check/issues). Problems with Tsuyu itself belong into the [issues of Tsuyu](https://github.com/HyperCriSiS/Tsuyu/issues).
+- **What the app found** about Tsuyu or Shizuku on your device belongs into the [issues of Tsuyu](https://github.com/HyperCriSiS/Tsuyu/issues/new?template=device_report.yml). The button in the report opens the right form.
+- **Problems of Tsuyu Check itself**, such as a crash or a test that does not end, belong into the [issues here](https://github.com/HyperCriSiS/Tsuyu-Check/issues).
 
 ## 📄 License
 

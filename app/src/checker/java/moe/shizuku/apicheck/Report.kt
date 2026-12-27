@@ -10,7 +10,7 @@ import moe.shizuku.apicheck.Checks.Status
 /** The report for an issue on GitHub, in English whatever the language of the app. */
 object Report {
 
-    private const val NEW_ISSUE = "https://github.com/HyperCriSiS/Tsuyu-Check/issues/new"
+    private const val NEW_ISSUE = "https://github.com/HyperCriSiS/Tsuyu/issues/new"
 
     /** GitHub and browsers cut off longer ones. */
     const val MAX_URL = 6000
