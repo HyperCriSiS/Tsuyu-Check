@@ -92,7 +92,7 @@ class ReportTest {
         val report = "50% & more\n+0:25 #1 ä"
         val link = Report.link(device, report)
         assertTrue(link.complete)
-        assertTrue(link.url.startsWith("https://github.com/HyperCriSiS/Tsuyu-Check/issues/new?template=device_report.yml&"))
+        assertTrue(link.url.startsWith("https://github.com/HyperCriSiS/Tsuyu/issues/new?template=device_report.yml&"))
         assertFalse("+" in link.url)
         assertEquals(mapOf("template" to "device_report.yml", "title" to "Device report: Example One (example)", "device" to device.device,
             "android" to device.android, "service" to device.service, "report" to report), url(link))

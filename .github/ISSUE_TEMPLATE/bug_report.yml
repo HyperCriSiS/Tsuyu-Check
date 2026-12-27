@@ -1,0 +1,29 @@
+name: Bug report
+description: The app Tsuyu Check itself does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only for problems of the app Tsuyu Check, such as a crash, a test that does not end or a wrong text.
+        What it found about Tsuyu goes to [Tsuyu](https://github.com/HyperCriSiS/Tsuyu/issues/new?template=device_report.yml).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Version of Tsuyu Check and of Android, and your device.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: The report of the app, if it helps. Read it first, everything here is public.
+      render: text

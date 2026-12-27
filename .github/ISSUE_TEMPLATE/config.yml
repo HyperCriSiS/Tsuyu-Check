@@ -1,5 +1,8 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
+  - name: Results of Tsuyu Check on your device
+    url: https://github.com/HyperCriSiS/Tsuyu/issues/new?template=device_report.yml
+    about: What the app found about Tsuyu or Shizuku belongs to Tsuyu. The app opens this form with your report filled in.
   - name: Problems with Tsuyu
     url: https://github.com/HyperCriSiS/Tsuyu/issues
     about: Please report problems with Tsuyu itself there.
