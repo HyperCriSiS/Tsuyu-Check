@@ -1,6 +1,7 @@
 plugins {
     id "com.android.application" apply false
     id "com.android.library" apply false
+    // Sets the version of Kotlin that com.android.application brings along.
     id "org.jetbrains.kotlin.android" apply false
 }
 
