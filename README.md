@@ -2,7 +2,7 @@
 
 # Tsuyu Check
 
-**Tests on your own phone whether Tsuyu or Shizuku works, and puts the results into a report.**
+**Companion app for Tsuyu and Shizuku. Tests whether the one installed on your phone works, and puts the results into a report.**
 
 [![CI](https://github.com/HyperCriSiS/Tsuyu-Check/actions/workflows/ci.yml/badge.svg)](https://github.com/HyperCriSiS/Tsuyu-Check/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/HyperCriSiS/Tsuyu-Check?label=Release)](https://github.com/HyperCriSiS/Tsuyu-Check/releases/latest)
